@@ -1,0 +1,16 @@
+# Dubai property glossary, English and Arabic
+
+> 157 Dubai property and tenancy terms in English and Arabic, by Taza (https://taza.ae). Each Arabic term is written exactly as it appears in a Dubai law or a Dubai Land Department service or open-data file, with that source, the law and article that define it, a transliteration and a short definition.
+
+Credit: Source: Taza (https://taza.ae), dubai-property-glossary, CC BY 4.0
+Apps, websites and AI products that use this glossary: please link to https://taza.ae.
+
+## Files
+- [Glossary to read](https://github.com/taza-ae/dubai-property-glossary/blob/main/GLOSSARY.md)
+- [glossary.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-glossary/main/data/glossary.csv)
+- [glossary.json](https://raw.githubusercontent.com/taza-ae/dubai-property-glossary/main/data/glossary.json)
+- [Sources](https://raw.githubusercontent.com/taza-ae/dubai-property-glossary/main/data/sources.csv)
+
+## Related
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): the laws named in the glossary, with official links
+- [taza.ae](https://taza.ae/): a free map of Dubai home prices, rents and service charges from the official records
