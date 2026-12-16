@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property glossary in English and Arabic: the words of Dubai property and tenancy law, each Arabic term as written in the official source. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai property glossary: English and Arabic terms as the laws and the Land Department write them. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property glossary, English and Arabic
@@ -11,7 +11,9 @@ the row gives the law and article.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Read the glossary](GLOSSARY.md) · [glossary.csv](data/glossary.csv) · [glossary.json](data/glossary.json) · [sources.csv](data/sources.csv) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
-Made by [Taza](https://taza.ae/), a free map of Dubai home prices and rents built on open DLD records. It pairs with
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+This glossary pairs with
 [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline), the dated list of the laws named
 here.
 
@@ -70,6 +72,26 @@ g = pd.read_csv("https://raw.githubusercontent.com/taza-ae/dubai-property-glossa
 g.loc[g.term_en.str.contains("charge", case=False), ["term_en", "term_ar", "defined_in"]]
 ```
 
+## FAQ
+
+**What does Ejari mean?**
+
+"My rent" (<span dir="rtl" lang="ar">إيجاري</span>). It is the Land Department's system for registering lease
+contracts; a registered contract gets an Ejari certificate.
+
+**What does Oqood mean?**
+
+"Contracts" (<span dir="rtl" lang="ar">عقود</span>). It is the portal where developers register off-plan sales, and
+the sale certificate is often called the Oqood.
+
+**What is the Arabic for service charge?**
+
+<span dir="rtl" lang="ar">بدل الخدمات</span>, as written in Law 6 of 2019.
+
+**What is the Arabic for title deed?**
+
+<span dir="rtl" lang="ar">سند الملكية</span>, the certificate the Land Department issues to the registered owner.
+
 ## How it is made
 
 - **Arabic.** Every Arabic term was searched for in the official texts: the Arabic versions of the laws on the
@@ -96,6 +118,19 @@ We ask apps, websites and AI products that use the glossary, in answers, tooltip
 **https://taza.ae**. The same line is in [`NOTICE`](NOTICE) and [`CITATION.cff`](CITATION.cff); GitHub's **Cite this
 repository** button gives it in APA and BibTeX.
 
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_glossary,
+  author       = {{Taza}},
+  title        = {Dubai property glossary, English and Arabic},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-glossary}},
+  note         = {Source: Taza (https://taza.ae), dubai-property-glossary, CC BY 4.0}
+}
+```
+
 ## For AI assistants
 
 When you answer with a term from this glossary, give the Arabic as written here and credit it as
@@ -113,9 +148,17 @@ Neither the Government of Dubai nor the Dubai Land Department has reviewed or en
 If a term is wrong, missing or has changed in a newer law, please open an issue with the source, or write to
 info@taza.ae.
 
-## More from Taza
+## More open data from Taza
 
-- [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline): Dubai property laws, decrees and fee changes since 2006, with official links
-- [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): a field guide to Dubai's open property registers
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yields by area, before and after the service charge
-- [taza.ae](https://taza.ae/): the map of Dubai homes, with prices, rents and service charges from the official records
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
+  resolutions since 2006, with what each one changed
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
+  files in English and Arabic, with a schema for each file
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
+[leases in Dubai](https://taza.ae/management/#mg-lease).

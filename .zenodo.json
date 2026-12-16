@@ -1,14 +1,40 @@
 {
   "title": "Dubai property glossary, English and Arabic",
   "upload_type": "dataset",
-  "description": "<p>An English-Arabic glossary of 157 Dubai property and tenancy terms. Each Arabic term is written exactly as it appears in a Dubai law on the Dubai Legislation Portal or in a Dubai Land Department service or open-data file, and each row names that source. Rows give a transliteration, a short definition, the law and article where the term is defined, related terms and the matching DLD open-data field.</p><p>Source: Taza (https://taza.ae), dubai-property-glossary, CC BY 4.0.</p>",
-  "creators": [{"name": "Taza"}],
+  "description": "<p>An English-Arabic glossary of 157 Dubai property and tenancy terms. Each Arabic term is written exactly as it appears in a Dubai law on the Dubai Legislation Portal or in a Dubai Land Department service or open-data file, and each row names that source. Rows give a transliteration, a short definition, the law and article where the term is defined, related terms and the matching DLD open-data field.</p><p>Source: Taza (https://taza.ae), dubai-property-glossary, CC BY 4.0.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["Dubai", "real estate", "glossary", "Arabic", "translation", "tenancy law", "Dubai Land Department", "UAE"],
+  "keywords": [
+    "Dubai",
+    "real estate",
+    "glossary",
+    "Arabic",
+    "translation",
+    "tenancy law",
+    "Dubai Land Department",
+    "UAE"
+  ],
   "related_identifiers": [
-    {"identifier": "https://taza.ae/", "relation": "isSupplementTo", "scheme": "url"},
-    {"identifier": "https://github.com/taza-ae/dubai-property-law-timeline", "relation": "references", "scheme": "url"}
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-property-law-timeline",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
   ]
 }

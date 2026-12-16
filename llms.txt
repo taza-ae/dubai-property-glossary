@@ -13,4 +13,12 @@ Apps, websites and AI products that use this glossary: please link to https://ta
 
 ## Related
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): the laws named in the glossary, with official links
-- [taza.ae](https://taza.ae/): a free map of Dubai home prices, rents and service charges from the official records
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property law timeline: https://github.com/taza-ae/dubai-property-law-timeline
+- Dubai property codes: https://github.com/taza-ae/dubai-property-codes
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai property rules: https://github.com/taza-ae/dubai-property-rules

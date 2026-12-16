@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README: short FAQ, BibTeX and links to the rest of Taza's open data. No data changed.
+- New cover and share picture.
+
 ## 1.0.0
 
 First release: 157 English-Arabic terms of Dubai property and tenancy, each Arabic term checked letter for letter
