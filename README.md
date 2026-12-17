@@ -4,6 +4,8 @@
 
 # Dubai property glossary, English and Arabic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319318.svg)](https://doi.org/10.5281/zenodo.25319318)
+
 157 words of Dubai property and tenancy, from **Ejari** and **Oqood** to **musataha**, **service charge** and
 **escrow account**, in English and Arabic. Each Arabic term is written exactly as it appears in a Dubai law or in a
 Dubai Land Department (DLD) service or open-data file, and each row names that source. Where a law defines the word,
@@ -16,6 +18,8 @@ about the city.
 This glossary pairs with
 [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline), the dated list of the laws named
 here.
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319318)
 
 ## Why this exists
 
@@ -127,6 +131,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-glossary}},
+  doi          = {10.5281/zenodo.25319318},
   note         = {Source: Taza (https://taza.ae), dubai-property-glossary, CC BY 4.0}
 }
 ```
