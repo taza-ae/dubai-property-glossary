@@ -156,8 +156,8 @@ info@taza.ae.
   increases, Ejari and the Golden Visa as data, each with its official source
 - [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
   Department files in English and Arabic, with a schema for each file
-- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
-  in English and Arabic words, for Python and JavaScript
+- [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
+  rent rises and notice side by side, each with its source
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
