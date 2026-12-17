@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 
+- First release archived on Zenodo, with a DOI. No change in the data.
 - README: short FAQ, BibTeX and links to the rest of Taza's open data. No data changed.
 - New cover and share picture.
 
