@@ -152,13 +152,13 @@ info@taza.ae.
 
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
   resolutions since 2006, with what each one changed
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
-  files in English and Arabic, with a schema for each file
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
+  Department files in English and Arabic, with a schema for each file
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
 [leases in Dubai](https://taza.ae/management/#mg-lease).
