@@ -29,13 +29,15 @@ languages need the official word and a place to check it.
 
 A few things this glossary makes plain:
 
-- **Usufruct** is <span dir="rtl" lang="ar">حق الانتفاع</span> in Law 7/2006, but the DLD files register its sale as
-  <span dir="rtl" lang="ar">بيع حق منفعة</span> and call the procedure "Sell Development" in English.
+- **Usufruct** is <span dir="rtl" lang="ar">حق الانتفاع</span> in Law 7/2006, but the DLD files register it as
+  <span dir="rtl" lang="ar">تسجيل حق منفعة</span> and call the procedure "Development Registration" in English.
 - **Oqood** is simply <span dir="rtl" lang="ar">عقود</span>, "contracts": the name of DLD's portal for off-plan sales.
 - **Service charge** in the law is <span dir="rtl" lang="ar">بدل الخدمات</span>, and Law 6/2019 sets it apart from the
   **usage charge**, <span dir="rtl" lang="ar">بدل الاستعمال</span>.
 - The DLD files spell some labels their own way, such as <span dir="rtl" lang="ar">هبه</span> for gift and
-  <span dir="rtl" lang="ar">شقه سكنيه</span> for flat. Both spellings are given, so a search in the files finds them.
+  <span dir="rtl" lang="ar">شقه سكنيه</span> for flat. For gift both spellings are given
+  (<span dir="rtl" lang="ar">هبة</span> and <span dir="rtl" lang="ar">هبه</span>), so a search in the files finds
+  either; for flat only the DLD spelling is.
 
 ## What is in it
 
