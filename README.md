@@ -55,7 +55,8 @@ brokers, valuation, property types, timeshare and acquisition for public benefit
 
 | | Terms |
 |---|---|
-| With a law and article | 102 |
+| With the law that defines or governs the term | 102 |
+| Of these, with the article | 91 |
 | Arabic found in the Arabic text of a law on the Dubai Legislation Portal | 84 |
 | Arabic found in a DLD service page or DLD legislation book | 32 |
 | Arabic found in the DLD open-data files (labels) | 41 |

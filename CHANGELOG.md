@@ -9,4 +9,4 @@
 ## 1.0.0
 
 First release: 157 English-Arabic terms of Dubai property and tenancy, each Arabic term checked letter for letter
-against an official source; 102 with the law and article that define them; 47 linked to a DLD open-data field.
+against an official source; 102 with the law that defines or governs them, 91 of these with the article; 47 linked to a DLD open-data field.
