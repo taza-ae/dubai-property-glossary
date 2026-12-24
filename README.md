@@ -19,6 +19,8 @@ This glossary pairs with
 [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline), the dated list of the laws named
 here.
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/words-dark.svg"><img src="img/words.svg" alt="Eight words of Dubai property in English and Arabic with the law or office behind each: title deed, off-plan, escrow account, service charge, landlord, tenant, Ejari and usufruct." width="640"></picture></p>
+
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319318)
 
 ## Why this exists
