@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+- Golden visa (residence): the Arabic term is now cited from GDRFA Dubai's service page. The Dubai Land Department page
+  it was read on has left dubailand.gov.ae (seen on 25 December 2026). The term, its spelling and its definition did not
+  change.
+
 ## 1.0.1
 
 - First release archived on Zenodo, with a DOI. No change in the data.

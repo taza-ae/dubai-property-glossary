@@ -2081,7 +2081,7 @@ The entity that values property being acquired, to fix the compensation.
 
 A long-term UAE residence permit; property owners can qualify through DLD when the value of their property meets the official threshold.
 
-- Arabic as found in: [Dubai Land Department, e-service: golden visa for investors (Arabic)](https://dubailand.gov.ae/ar/eservices/request-for-golden-visa-investor/)
+- Arabic as found in: [GDRFA Dubai, service: issuing a golden residence permit for investors (Arabic)](https://gdrfad.gov.ae/ar/node/13914)
 - Related: [Title deed](#title-deed)
 - Explained on taza.ae: [taza.ae/golden-visa/](https://taza.ae/golden-visa/)
 
